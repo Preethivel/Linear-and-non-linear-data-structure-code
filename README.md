@@ -32,4 +32,8 @@
 |  |
 | ------- |
 | [2206-divide-array-into-equal-pairs](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2206-divide-array-into-equal-pairs) |
+## String
+|  |
+| ------- |
+| [2278-percentage-of-letter-in-string](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2278-percentage-of-letter-in-string) |
 <!---LeetCode Topics End-->
