@@ -7,6 +7,7 @@
 | [1266-minimum-time-visiting-all-points](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/1266-minimum-time-visiting-all-points) |
 | [1854-maximum-population-year](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/1854-maximum-population-year) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2206-divide-array-into-equal-pairs) |
+| [2678-number-of-senior-citizens](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2678-number-of-senior-citizens) |
 ## Counting
 |  |
 | ------- |
@@ -36,4 +37,5 @@
 |  |
 | ------- |
 | [2278-percentage-of-letter-in-string](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2278-percentage-of-letter-in-string) |
+| [2678-number-of-senior-citizens](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2678-number-of-senior-citizens) |
 <!---LeetCode Topics End-->
