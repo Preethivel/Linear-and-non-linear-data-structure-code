@@ -38,4 +38,5 @@
 | ------- |
 | [2278-percentage-of-letter-in-string](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2278-percentage-of-letter-in-string) |
 | [2678-number-of-senior-citizens](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2678-number-of-senior-citizens) |
+| [2710-remove-trailing-zeros-from-a-string](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2710-remove-trailing-zeros-from-a-string) |
 <!---LeetCode Topics End-->
