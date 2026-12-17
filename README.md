@@ -12,6 +12,7 @@
 ## Counting
 |  |
 | ------- |
+| [1742-maximum-number-of-balls-in-a-box](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/1742-maximum-number-of-balls-in-a-box) |
 | [1854-maximum-population-year](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/1854-maximum-population-year) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2206-divide-array-into-equal-pairs) |
 ## Prefix Sum
@@ -22,6 +23,7 @@
 |  |
 | ------- |
 | [1266-minimum-time-visiting-all-points](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/1266-minimum-time-visiting-all-points) |
+| [1742-maximum-number-of-balls-in-a-box](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/1742-maximum-number-of-balls-in-a-box) |
 ## Geometry
 |  |
 | ------- |
@@ -29,6 +31,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [1742-maximum-number-of-balls-in-a-box](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/1742-maximum-number-of-balls-in-a-box) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2206-divide-array-into-equal-pairs) |
 ## Bit Manipulation
 |  |
