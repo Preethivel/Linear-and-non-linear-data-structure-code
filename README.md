@@ -40,6 +40,7 @@
 ## String
 |  |
 | ------- |
+| [2224-minimum-number-of-operations-to-convert-time](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2224-minimum-number-of-operations-to-convert-time) |
 | [2278-percentage-of-letter-in-string](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2278-percentage-of-letter-in-string) |
 | [2678-number-of-senior-citizens](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2678-number-of-senior-citizens) |
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2710-remove-trailing-zeros-from-a-string) |
@@ -47,4 +48,8 @@
 |  |
 | ------- |
 | [2643-row-with-maximum-ones](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2643-row-with-maximum-ones) |
+## Greedy
+|  |
+| ------- |
+| [2224-minimum-number-of-operations-to-convert-time](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2224-minimum-number-of-operations-to-convert-time) |
 <!---LeetCode Topics End-->
