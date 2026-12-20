@@ -8,6 +8,7 @@
 | [1854-maximum-population-year](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/1854-maximum-population-year) |
 | [2057-smallest-index-with-equal-value](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2057-smallest-index-with-equal-value) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2206-divide-array-into-equal-pairs) |
+| [2239-find-closest-number-to-zero](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2239-find-closest-number-to-zero) |
 | [2643-row-with-maximum-ones](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2643-row-with-maximum-ones) |
 | [2678-number-of-senior-citizens](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2678-number-of-senior-citizens) |
 ## Counting
