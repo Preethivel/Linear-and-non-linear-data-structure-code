@@ -35,6 +35,7 @@
 | ------- |
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/1742-maximum-number-of-balls-in-a-box) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2206-divide-array-into-equal-pairs) |
+| [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -44,6 +45,7 @@
 | ------- |
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2224-minimum-number-of-operations-to-convert-time) |
 | [2278-percentage-of-letter-in-string](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2278-percentage-of-letter-in-string) |
+| [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 | [2315-count-asterisks](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2315-count-asterisks) |
 | [2678-number-of-senior-citizens](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2678-number-of-senior-citizens) |
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2710-remove-trailing-zeros-from-a-string) |
@@ -55,4 +57,8 @@
 |  |
 | ------- |
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2224-minimum-number-of-operations-to-convert-time) |
+## Enumeration
+|  |
+| ------- |
+| [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 <!---LeetCode Topics End-->
