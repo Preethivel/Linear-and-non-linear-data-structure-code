@@ -9,6 +9,7 @@
 | [2057-smallest-index-with-equal-value](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2057-smallest-index-with-equal-value) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2206-divide-array-into-equal-pairs) |
 | [2239-find-closest-number-to-zero](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2239-find-closest-number-to-zero) |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [2643-row-with-maximum-ones](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2643-row-with-maximum-ones) |
 | [2678-number-of-senior-citizens](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2678-number-of-senior-citizens) |
 ## Counting
@@ -61,4 +62,12 @@
 |  |
 | ------- |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2558-take-gifts-from-the-richest-pile) |
+## Simulation
+|  |
+| ------- |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2558-take-gifts-from-the-richest-pile) |
 <!---LeetCode Topics End-->
