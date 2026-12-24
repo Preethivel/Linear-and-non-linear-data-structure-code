@@ -25,6 +25,7 @@
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/0319-bulb-switcher) |
 | [1266-minimum-time-visiting-all-points](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/1266-minimum-time-visiting-all-points) |
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/1742-maximum-number-of-balls-in-a-box) |
 ## Geometry
@@ -70,4 +71,8 @@
 |  |
 | ------- |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2558-take-gifts-from-the-richest-pile) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
