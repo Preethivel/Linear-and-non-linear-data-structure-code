@@ -26,6 +26,7 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/0672-bulb-switcher-ii) |
 | [1266-minimum-time-visiting-all-points](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/1266-minimum-time-visiting-all-points) |
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/1742-maximum-number-of-balls-in-a-box) |
 ## Geometry
@@ -41,6 +42,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/0672-bulb-switcher-ii) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2206-divide-array-into-equal-pairs) |
 ## String
 |  |
@@ -75,4 +77,12 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/0319-bulb-switcher) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
