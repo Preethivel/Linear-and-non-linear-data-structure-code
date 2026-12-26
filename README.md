@@ -12,6 +12,7 @@
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [2643-row-with-maximum-ones](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2643-row-with-maximum-ones) |
 | [2678-number-of-senior-citizens](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2678-number-of-senior-citizens) |
+| [3842-toggle-light-bulbs](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -39,6 +40,7 @@
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/1742-maximum-number-of-balls-in-a-box) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2206-divide-array-into-equal-pairs) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
+| [3842-toggle-light-bulbs](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/3842-toggle-light-bulbs) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -73,6 +75,7 @@
 |  |
 | ------- |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2558-take-gifts-from-the-richest-pile) |
+| [3842-toggle-light-bulbs](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/3842-toggle-light-bulbs) |
 ## Brainteaser
 |  |
 | ------- |
@@ -85,4 +88,8 @@
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/0672-bulb-switcher-ii) |
+## Sorting
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
