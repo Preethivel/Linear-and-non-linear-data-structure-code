@@ -30,6 +30,7 @@
 | [0672-bulb-switcher-ii](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/0672-bulb-switcher-ii) |
 | [1266-minimum-time-visiting-all-points](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/1266-minimum-time-visiting-all-points) |
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/1742-maximum-number-of-balls-in-a-box) |
+| [3894-traffic-signal-color](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/3894-traffic-signal-color) |
 ## Geometry
 |  |
 | ------- |
@@ -55,6 +56,7 @@
 | [2315-count-asterisks](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2315-count-asterisks) |
 | [2678-number-of-senior-citizens](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2678-number-of-senior-citizens) |
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2710-remove-trailing-zeros-from-a-string) |
+| [3894-traffic-signal-color](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
@@ -76,6 +78,7 @@
 | ------- |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [3842-toggle-light-bulbs](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
 |  |
 | ------- |
