@@ -13,6 +13,7 @@
 | [2643-row-with-maximum-ones](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2643-row-with-maximum-ones) |
 | [2678-number-of-senior-citizens](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2678-number-of-senior-citizens) |
 | [3842-toggle-light-bulbs](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Counting
 |  |
 | ------- |
@@ -23,6 +24,7 @@
 |  |
 | ------- |
 | [1854-maximum-population-year](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/1854-maximum-population-year) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Math
 |  |
 | ------- |
