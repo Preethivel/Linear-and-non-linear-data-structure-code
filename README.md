@@ -12,6 +12,7 @@
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [2643-row-with-maximum-ones](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2643-row-with-maximum-ones) |
 | [2678-number-of-senior-citizens](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2678-number-of-senior-citizens) |
+| [2974-minimum-number-game](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2974-minimum-number-game) |
 | [3842-toggle-light-bulbs](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Counting
@@ -75,10 +76,12 @@
 |  |
 | ------- |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2558-take-gifts-from-the-richest-pile) |
+| [2974-minimum-number-game](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2974-minimum-number-game) |
 ## Simulation
 |  |
 | ------- |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2558-take-gifts-from-the-richest-pile) |
+| [2974-minimum-number-game](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2974-minimum-number-game) |
 | [3842-toggle-light-bulbs](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
@@ -96,5 +99,6 @@
 ## Sorting
 |  |
 | ------- |
+| [2974-minimum-number-game](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2974-minimum-number-game) |
 | [3842-toggle-light-bulbs](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
