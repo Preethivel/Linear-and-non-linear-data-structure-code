@@ -6,6 +6,7 @@
 | ------- |
 | [1266-minimum-time-visiting-all-points](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/1266-minimum-time-visiting-all-points) |
 | [1854-maximum-population-year](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/1854-maximum-population-year) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2057-smallest-index-with-equal-value](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2057-smallest-index-with-equal-value) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2206-divide-array-into-equal-pairs) |
 | [2239-find-closest-number-to-zero](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2239-find-closest-number-to-zero) |
@@ -20,6 +21,7 @@
 | ------- |
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/1742-maximum-number-of-balls-in-a-box) |
 | [1854-maximum-population-year](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/1854-maximum-population-year) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2206-divide-array-into-equal-pairs) |
 ## Prefix Sum
 |  |
@@ -42,6 +44,7 @@
 |  |
 | ------- |
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/1742-maximum-number-of-balls-in-a-box) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2206-divide-array-into-equal-pairs) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 | [3842-toggle-light-bulbs](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/3842-toggle-light-bulbs) |
@@ -53,6 +56,7 @@
 ## String
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2224-minimum-number-of-operations-to-convert-time) |
 | [2278-percentage-of-letter-in-string](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2278-percentage-of-letter-in-string) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
