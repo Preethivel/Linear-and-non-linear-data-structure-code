@@ -105,4 +105,8 @@
 | ------- |
 | [2974-minimum-number-game](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2974-minimum-number-game) |
 | [3842-toggle-light-bulbs](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/3842-toggle-light-bulbs) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
