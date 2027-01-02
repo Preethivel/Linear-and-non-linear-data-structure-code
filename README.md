@@ -44,6 +44,7 @@
 |  |
 | ------- |
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/1742-maximum-number-of-balls-in-a-box) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2206-divide-array-into-equal-pairs) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
@@ -56,6 +57,7 @@
 ## String
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2224-minimum-number-of-operations-to-convert-time) |
 | [2278-percentage-of-letter-in-string](https://github.com/Preethivel/Linear-and-non-linear-data-structure-code/tree/master/2278-percentage-of-letter-in-string) |
